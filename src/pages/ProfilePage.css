@@ -1,0 +1,226 @@
+.create-profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://99robots.com/wp-content/uploads/2015/04/travel-themes.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative; /* required for positioning back button */
+}
+
+/* Profile form styling */
+.profile-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  padding: 20px;
+  background: transparent;
+  box-shadow: none;
+}
+
+.profile-form h2 {
+  margin-bottom: 18px;
+  position: relative;
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.profile-form h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ffffff;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.profile-form input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+.profile-form input::placeholder {
+  color: #888;
+}
+
+.btn {
+  padding: 12px 24px;
+  margin-top: 12px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Profile Picture */
+.profile-pic-wrapper {
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.profile-pic-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+/* Profile Card */
+.profile-card {
+  width: 360px;
+  background: rgba(255, 248, 240, 0.85);
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 10px;
+  backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  animation: fadeInCard 0.8s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.015);
+}
+
+@keyframes fadeInCard {
+  0% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.profile-header {
+  position: relative;
+  height: 180px;
+}
+
+.background-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+}
+
+.profile-img-wrapper {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-body {
+  padding: 20px 20px 20px;
+  text-align: center;
+  margin-top: -60px;
+}
+
+.profile-name {
+  margin: 5px 0 5px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.profile-role {
+  color: #888;
+  margin-bottom: 15px;
+}
+
+.profile-info {
+  text-align: left;
+  padding: 0 20px;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.profile-info p {
+  margin: 6px 0;
+}
+
+/* Edit Button */
+.edit-btn {
+  padding: 8px 18px;
+  margin-top: 15px;
+  background-color: #297dad;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.edit-btn:hover {
+  background-color: #297dad;
+  transform: scale(1.03);
+}
+
+/* 🔙 Back Button */
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: #0072ff;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  z-index: 999;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.back-button:hover {
+  background-color: #005ecc;
+}
+
+.arrow-icon {
+  font-size: 18px;
+}

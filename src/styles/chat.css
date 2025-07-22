@@ -1,0 +1,186 @@
+.chat-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Ubuntu', sans-serif;
+  position: relative;
+  z-index: 0;
+}
+
+/* Background Image */
+.chat-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://wallpaperaccess.com/full/1431622.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -2;
+}
+
+/* No white overlay */
+.chat-container::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  z-index: -1;
+}
+
+/* Sidebar (transparent background) */
+.chat-sidebar {
+  width: 300px;
+  padding: 20px;
+  color: white;
+  overflow-y: auto;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Sidebar User */
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: background 0.3s;
+}
+
+.sidebar-user.active {
+  background-color: rgba(0, 123, 255, 0.4);
+  border-left: 4px solid #fff;
+}
+
+.sidebar-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sidebar-info span {
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  color: white;
+}
+
+/* Buttons */
+.request-button,
+.accept-button,
+.reject-button {
+  padding: 5px 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+  color: white;
+}
+
+.request-button {
+  background-color: #dc3545;
+}
+
+.accept-button {
+  background-color: #28a745;
+}
+
+.reject-button {
+  background-color: #6c757d;
+}
+
+.request-button.disabled {
+  background-color: #999;
+}
+
+.status-text {
+  font-size: 13px;
+  color: #eee;
+}
+
+/* Chat Main (fully transparent) */
+.chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  color: white;
+  overflow: hidden;
+}
+
+/* Empty Chat Message */
+.empty-chat {
+  margin: auto;
+  font-size: 18px;
+  color: white;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Chat Window */
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: transparent;
+}
+
+/* Chat Input */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  background-color: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.chat-input input::placeholder {
+  color: #ccc;
+}
+
+.chat-input button {
+  background-color: #007bff;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background-color: #0056b3;
+}
+.back-arrow-btn {
+  background-color: #09b8fd; /* Sky blue */
+  border: none;
+  color: white;
+  font-size: 18px;
+  padding: 8px 8px;
+  border-radius: 8px;
+  margin: 0 0 5px 10px; /* Reduced top margin to move up */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  top: -5px; /* Moves the button upward */
+}
+
+.back-arrow-btn:hover {
+  background-color: #6fc3e2;
+}
